@@ -813,7 +813,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
         </div>
         <p class="pitch">Warm saturation to full chaotic breakup. Twenty equations shape your sound, and the display draws them live.</p>
         <div class="heroBuy">
-          <a class="key bake tick" href="https://clayandkelsy.com/cart/?add-to-cart=7161" itemprop="url">Buy Hot Mess <span class="m">$39</span></a>
+          <a class="key bake tick" href="https://clayandkelsy.com/cart/?add-to-cart=7161">Buy Hot Mess <span class="m">$39</span></a>
           <a class="key heroDemo" href="https://clayandkelsy.com/go/hot-mess-download" data-demo>Free demo</a>
           <a class="textLink listenLink" href="#hotmess-presets">Hear it first &darr;</a>
         </div>

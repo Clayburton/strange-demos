@@ -800,7 +800,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
   <div class="bar" aria-label="Hot Mess page navigation"><div class="barIn">
     <a class="barName" href="#hotmess-top" aria-label="Hot Mess, back to top"><span class="softCastLogo" aria-hidden="true"></span></a><span class="barKick">a chaos distortion</span>
     <div class="miniPlayer" hidden><span class="miniNow">Butterfly Effect</span><button type="button" class="key s miniStop">Stop</button><label class="miniMix">Mix <input type="range" min="0" max="100" value="100" step="1" data-mix aria-label="Mix in playback bar"><output class="miniMixOut">100%</output></label><a class="miniBack" href="#hotmess-presets">Player</a></div>
-    <div class="barTabs"><a href="#hotmess-presets" data-sec="hotmess-presets">Hear it</a><a href="#hotmess-idea" data-sec="hotmess-idea">See it</a><a href="#hotmess-questions" data-sec="hotmess-questions">Questions</a><a class="key s bake tick" href="https://clayandkelsy.com/cart/?add-to-cart=7161">Buy &middot; $39</a></div>
+    <div class="barTabs"><a href="#hotmess-presets" data-sec="hotmess-presets">Hear it</a><a href="#hotmess-idea" data-sec="hotmess-idea">See it</a><a href="#hotmess-questions" data-sec="hotmess-questions">Questions</a><a class="key s bake tick" href="https://clayandkelsy.com/checkout/?add-to-cart=7161">Buy &middot; $39</a></div>
   </div></div>
 
   <section class="hero" id="hotmess-top"><div class="wrap">
@@ -813,7 +813,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
         </div>
         <p class="pitch">Warm saturation to full chaotic breakup. Twenty equations shape your sound, and the display draws them live.</p>
         <div class="heroBuy">
-          <a class="key bake tick" href="https://clayandkelsy.com/cart/?add-to-cart=7161">Buy Hot Mess <span class="m">$39</span></a>
+          <a class="key bake tick" href="https://clayandkelsy.com/checkout/?add-to-cart=7161">Buy Hot Mess <span class="m">$39</span></a>
           <a class="key heroDemo" href="https://clayandkelsy.com/go/hot-mess-download" data-demo>Free demo</a>
           <a class="textLink listenLink" href="#hotmess-presets">Hear it first &darr;</a>
         </div>
@@ -921,7 +921,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
       <p class="cki-purchase__once">One-time purchase</p>
       <p class="cki-purchase__compat">For Mac and Windows.<br>VST3 and AU on Mac, VST3 on Windows.</p>
       <div class="cki-purchase__actions">
-        <a class="cki-purchase__primary" href="https://clayandkelsy.com/cart/?add-to-cart=7161">Buy Hot Mess</a>
+        <a class="cki-purchase__primary" href="https://clayandkelsy.com/checkout/?add-to-cart=7161">Buy Hot Mess</a>
         <a class="cki-purchase__trial" href="https://clayandkelsy.com/go/hot-mess-download" data-demo>Download the free demo</a>
       </div>
       <p class="cki-purchase__demo-alt"><a href="https://clayandkelsy.com/go/hot-mess-download-windows" data-demo-alt>Download for Windows instead</a></p>

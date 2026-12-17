@@ -956,7 +956,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
     <div class="dialogTop"><h2 id="hm-faq-title">Questions</h2><button type="button" class="key faqClose">Close</button></div>
     <div class="faqScroll">
     <div id="hotmess-questions" itemscope itemtype="https://schema.org/FAQPage"><div class="answers">
-    <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary itemprop="name">Which DAWs does it work in?</summary><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">It comes as VST3 and AU on Mac, and VST3 on Windows. We&rsquo;ve tested it in Ableton Live on Mac and REAPER on Windows.</p></div></details>
+    <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary itemprop="name">Which DAWs does it work in?</summary><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">It comes as VST3 and AU on Mac, and VST3 on Windows. We&rsquo;ve tested it in Logic Pro and Ableton Live on Mac, and in REAPER and Ableton Live on Windows. There&rsquo;s no AAX version, so it won&rsquo;t run in Pro Tools.</p></div></details>
     <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary itemprop="name">Mac or Windows?</summary><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Both. On Mac it&rsquo;s a universal build: macOS 10.13 or later on Intel, and macOS 11 or later on Apple silicon. On Windows it needs Windows 10 or later, 64-bit.</p></div></details>
     <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary itemprop="name">Is there a free demo?</summary><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. The demo is the full plugin. The sound dips for about a second every 45 seconds until you enter your license key.</p></div></details>
     <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><summary itemprop="name">Is the plugin display really the equation?</summary><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Yes. The plugin draws the same math and live values as its sound. The animated studies on this page illustrate textbook equations separately from the recorded audio demos.</p></div></details>
@@ -967,8 +967,8 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
     <dl class="factsList">
       <div><dt>What it is</dt><dd>A chaos distortion plugin. Warm saturation to full chaotic breakup. Twenty equations shape your sound, and the display draws them live.</dd></div>
       <div><dt>Formats</dt><dd>VST3 and AU on Mac, VST3 on Windows.</dd></div>
-      <div><dt>Mac</dt><dd>macOS 10.13 or later on Intel, macOS 11 or later on Apple silicon. Tested in Ableton Live.</dd></div>
-      <div><dt>Windows</dt><dd>Windows 10 or later, 64-bit. Tested in REAPER.</dd></div>
+      <div><dt>Mac</dt><dd>macOS 10.13 or later on Intel, macOS 11 or later on Apple silicon. Tested in Logic Pro and Ableton Live.</dd></div>
+      <div><dt>Windows</dt><dd>Windows 10 or later, 64-bit. Tested in REAPER and Ableton Live.</dd></div>
       <div><dt>Price</dt><dd><span class="factsPrice">$39</span>, a one-time purchase.</dd></div>
       <div><dt>Free demo</dt><dd>The demo is the full plugin. The sound dips for about a second every 45 seconds until you enter your license key.</dd></div>
       <div><dt>License</dt><dd>Your key comes by email and is checked on your computer. No account needed.</dd></div>
@@ -981,7 +981,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
   <div class="hmOfferIn">
     <div class="hmOfferArt" aria-hidden="true"><canvas></canvas></div>
     <button type="button" class="hmOfferClose">Close</button>
-    <h2 id="hm-offer-title"><span class="hmAfter">Your download has started.</span><span class="hmTry" hidden>Try Hot Mess free for 7&nbsp;days.</span></h2>
+    <h2 id="hm-offer-title"><span class="hmAfter">Your download has started.</span><span class="hmTry" hidden>A free week with Hot&nbsp;Mess.</span></h2>
     <p class="hmAfter">The demo&#8217;s sound dips for about a second every 45 seconds. Sign up and we&#8217;ll email you a code that stops the dips for <span class="hmOfferDays">7 days</span>.</p>
     <p class="hmTry" hidden>We&#8217;ll email you a code that stops the demo&#8217;s dips for <span class="hmOfferDays">7 days</span>, and your download starts right away.</p>
     <form class="hmOfferForm">
@@ -999,7 +999,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
   <div class="hmOfferIn">
     <div class="hmOfferArt" aria-hidden="true"><canvas></canvas></div>
     <button type="button" class="hmOfferClose">Close</button>
-    <h2 id="hm-link-title">Try Hot Mess free for 7&nbsp;days.</h2>
+    <h2 id="hm-link-title">A free week with Hot&nbsp;Mess.</h2>
     <p>Hot Mess is a plugin for Mac and Windows, so it won&#8217;t install on a phone. We&#8217;ll email you the download and a code that stops the demo&#8217;s dips for <span class="hmOfferDays">7 days</span>.</p>
     <form class="hmOfferForm">
       <label for="hm-link-email">Your email</label>

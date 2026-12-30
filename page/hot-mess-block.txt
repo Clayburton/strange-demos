@@ -837,7 +837,8 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
 .ckhm.hmReady .heroBuy{align-items:stretch}
 .ckhm.hmReady .heroBuy .key{text-wrap:balance}
 /* The site theme paints every hovered or focused button; these stay clear. */
-.ckhm .hmListen .hmAB button:is(:hover,:focus,:active),.ckhm .hmListen .hmLevel:is(:hover,:focus,:active),.ckhm .motionToggle:is(:hover,:focus,:active){background:transparent!important}
+.ckhm .hmListen .hmAB button:is(:hover,:focus,:active),.ckhm .hmListen .hmLevel:is(:hover,:focus,:active),.ckhm .motionToggle:is(:hover,:focus,:active),.ckhm .filmPause:is(:hover,:focus,:active),.ckhm button.retry:is(:hover,:focus,:active),button.hmOfferClose.hmOfferClose:is(:hover,:focus,:active),button.hmOfferNo.hmOfferNo:is(:hover,:focus,:active){background:transparent!important}
+.ckhm .filmPause:is(:hover,:focus,:active){color:inherit!important}.ckhm .cki-purchase__gallery .filmPause:is(:hover,:focus,:active){color:var(--cp-muted)!important}.ckhm button.retry:is(:hover,:focus,:active){color:var(--ink)!important}.ckhm :is(.faqClose,.zoomFit,.zoomClose):is(:hover,:focus,:active){color:var(--ink)!important}
 @media(min-width:560px) and (max-width:759px){.ckhm.hmReady.hmReady .hero{padding-top:154px}}
 .ckhm .hero .facts{display:grid;grid-template-columns:auto auto;align-items:center;justify-content:space-between;gap:0 12px;font-size:12px;line-height:1.55}
 .ckhm .facts span+span{grid-column:1}

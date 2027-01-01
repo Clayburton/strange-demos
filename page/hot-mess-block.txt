@@ -1261,7 +1261,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
   </div>
 </section>
 
-  <script type="application/ld+json" id="hm-ld">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hot Mess","applicationCategory":"MultimediaApplication","applicationSubCategory":"Audio plugin (VST3, AU)","operatingSystem":"macOS 10.13 or later on Intel, macOS 11 or later on Apple silicon, Windows 10 or later (64-bit)","description":"A chaos distortion plugin. Warm saturation to full chaotic breakup. Twenty equations shape your sound, and the display draws them live.","url":"https://clayandkelsy.com/hot-mess/","image":["https://clayandkelsy.com/wp-content/uploads/2026/11/hot-mess-face-2026-11-17.png","https://clayandkelsy.com/wp-content/uploads/2026/11/hot-mess-share-1200x630-2026-11-17.jpg"],"publisher":{"@type":"Organization","name":"Clay and Kelsy Instruments","url":"https://clayandkelsy.com/"},"offers":{"@type":"Offer","price":"39","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://clayandkelsy.com/hot-mess/"}}</script>
+  <script type="application/ld+json" id="hm-ld">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hot Mess","applicationCategory":"MultimediaApplication","applicationSubCategory":"Audio plugin (VST3, AU)","operatingSystem":"macOS 10.13 or later on Intel, macOS 11 or later on Apple silicon, Windows 10 or later (64-bit)","description":"A chaos distortion plugin. Add warmth to a vocal, grit to a bass or guitar, or tear a drum loop apart. Twenty equations shape your sound, and the display draws them live.","url":"https://clayandkelsy.com/hot-mess/","image":["https://clayandkelsy.com/wp-content/uploads/2026/11/hot-mess-face-2026-11-17.png","https://clayandkelsy.com/wp-content/uploads/2026/11/hot-mess-share-1200x630-2026-11-17.jpg"],"publisher":{"@type":"Organization","name":"Clay and Kelsy Instruments","url":"https://clayandkelsy.com/"},"offers":{"@type":"Offer","price":"39","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://clayandkelsy.com/hot-mess/"}}</script>
   <section class="sec pageEnd"><div class="wrap">
     <nav class="hmMore" aria-labelledby="hm-more-h"><h2 class="hmMoreH" id="hm-more-h">Our other plugins</h2>
       <ul class="hmMoreList" role="list">
@@ -1283,7 +1283,7 @@ font-family:var(--mono);font-size:16px;line-height:1.6;color:var(--ink);backgrou
     </div></div>
     <div class="factsSec" id="hotmess-facts">
     <dl class="factsList">
-      <div><dt>What it is</dt><dd>A chaos distortion plugin. Warm saturation to full chaotic breakup. Twenty equations shape your sound, and the display draws them live.</dd></div>
+      <div><dt>What it is</dt><dd>A chaos distortion plugin. Add warmth to a vocal, grit to a bass or guitar, or tear a drum loop apart. Twenty equations shape your sound, and the display draws them live.</dd></div>
       <div><dt>Formats</dt><dd>VST3 and AU on Mac, VST3 on Windows.</dd></div>
       <div><dt>Mac</dt><dd>macOS 10.13 or later on Intel, macOS 11 or later on Apple silicon. Tested in Logic Pro and Ableton Live.</dd></div>
       <div><dt>Windows</dt><dd>Windows 10 or later, 64-bit. Tested in REAPER and Ableton Live.</dd></div>
